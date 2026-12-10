@@ -231,6 +231,10 @@ export const STARFROST = {
         { name: 'cedarwood_incense' },
         { name: 'pine_needle_dye' },
         { name: 'ginger_dye' },
+        { name: 'gingerbread_man' },
+        { name: 'pine_needle_coaster' },
+        { name: 'ginger_yellow_scarf' },
+        { name: 'gingerbread_man_stocking' },
     ],
 };
 
